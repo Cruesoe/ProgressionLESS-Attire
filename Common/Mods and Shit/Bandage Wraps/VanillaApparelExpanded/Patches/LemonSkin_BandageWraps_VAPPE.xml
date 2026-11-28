@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- VAE_SterileAttire: replaces its prerequisites -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="VAE_SterileAttire"]/prerequisites</xpath>
     <match Class="PatchOperationReplace">

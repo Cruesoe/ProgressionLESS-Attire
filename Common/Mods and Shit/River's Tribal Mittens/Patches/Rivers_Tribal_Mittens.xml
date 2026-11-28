@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-  <!-- Change Naming -->
-
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName = "River_Tribal_mittens"]/label</xpath>
     <value>

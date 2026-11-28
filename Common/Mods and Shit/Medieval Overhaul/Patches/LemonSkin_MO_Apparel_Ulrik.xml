@@ -10,7 +10,6 @@
     </value>
   </Operation>
   <!-- Heavy hauberk (adorned) -->
-  <!-- Warrior's armor -->
   <Operation Class="PatchOperationRemove">
     <xpath>Defs/ThingDef[defName="DankPyon_Apparel_AdornedWarriorArmor"]/apparel/bodyPartGroups/li[.="Legs"]</xpath>
   </Operation>

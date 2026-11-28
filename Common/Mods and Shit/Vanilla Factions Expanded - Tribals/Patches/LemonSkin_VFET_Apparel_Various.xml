@@ -27,7 +27,6 @@
       </thingCategories>
     </value>
   </Operation>
-  <!-- Apparel_WarMask -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="Apparel_WarMask"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationReplace">
