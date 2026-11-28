@@ -30,7 +30,7 @@
 
     <li IfModActive="OskarPotocki.VFE.Classical">Common/Mods and Shit/Vanilla Factions Expanded - Classical</li>
     <li IfModActive="OskarPotocki.VFE.Classical" IfModNotActive="CETeam.CombatExtended">Common/Mods and Shit/Vanilla Factions Expanded - Classical/WithoutCombatExtended</li>
-    <!-- Leafwear: VFE Tribals with Leaf Skirt or Satyr and Faun; its Node Research entry is listed first so it patches last -->
+    <!-- Leafwear: its Node Research entry is listed first so it patches last -->
     <li IfModActive="sd.leafskirt,tug.SatyrFaun.Expanded" IfModActiveAll="OskarPotocki.VFE.Tribals,ferny.noderesearch">Common/Mods and Shit/Vanilla Factions Expanded - Tribals/LeafwearNodeResearch</li>
     <li IfModActive="sd.leafskirt,tug.SatyrFaun.Expanded" IfModActiveAll="OskarPotocki.VFE.Tribals">Common/Mods and Shit/Vanilla Factions Expanded - Tribals/Leafwear</li>
     <li IfModActive="OskarPotocki.VFE.Tribals">Common/Mods and Shit/Vanilla Factions Expanded - Tribals</li>
@@ -145,7 +145,6 @@
     <li IfModActive="ludeon.rimworld.anomaly">Common/Mods and Shit/Anomaly</li>
     <li IfModActive="ludeon.rimworld.odyssey">Common/Mods and Shit/Odyssey</li>
 
-    <!-- For rebalances -->
     <li IfModActive="DankPyon.Medieval.Overhaul">Common/Mods and Shit/Medieval Overhaul</li>
     <li IfModActive="DankPyon.Medieval.Overhaul" IfModNotActive="CETeam.CombatExtended">Common/Mods and Shit/Medieval Overhaul/WithoutCombatExtended</li>
     <li IfModActive="DankPyon.Medieval.Overhaul.House.Roxmont">Common/Mods and Shit/Medieval Overhaul - House Roxmont</li>
@@ -161,7 +160,7 @@
 
     <li IfModActive="OskarPotocki.VFE.Classical">Common/Mods and Shit/Vanilla Factions Expanded - Classical</li>
     <li IfModActive="OskarPotocki.VFE.Classical" IfModNotActive="CETeam.CombatExtended">Common/Mods and Shit/Vanilla Factions Expanded - Classical/WithoutCombatExtended</li>
-    <!-- Leafwear: VFE Tribals with Leaf Skirt or Satyr and Faun; its Node Research entry is listed first so it patches last -->
+    <!-- Leafwear: its Node Research entry is listed first so it patches last -->
     <li IfModActive="sd.leafskirt,tug.SatyrFaun.Expanded" IfModActiveAll="OskarPotocki.VFE.Tribals,ferny.noderesearch">Common/Mods and Shit/Vanilla Factions Expanded - Tribals/LeafwearNodeResearch</li>
     <li IfModActive="sd.leafskirt,tug.SatyrFaun.Expanded" IfModActiveAll="OskarPotocki.VFE.Tribals">Common/Mods and Shit/Vanilla Factions Expanded - Tribals/Leafwear</li>
     <li IfModActive="OskarPotocki.VFE.Tribals">Common/Mods and Shit/Vanilla Factions Expanded - Tribals</li>
@@ -236,7 +235,6 @@
     <li IfModActive="ferny.noderesearch">Common/Mods and Shit/Node Research</li>
 
 
-    <!-- For bench organization -->
     <li IfModActive="Gunmar.VictorianEraApparels">Common/Mods and Shit/Victorian Era Apparels!</li>
     <li IfModActive="Gunmar.VictorianEraApparels" IfModNotActive="CETeam.CombatExtended">Common/Mods and Shit/Victorian Era Apparels!/WithoutCombatExtended</li>
     <li IfModActive="UNAGI.huyuhuku.SET">Common/Mods and Shit/UNAGI Winter Clothing</li>

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Leafwear: loaded with VFE Tribals and Leaf Skirt or Roo's Satyr and Faun Xenotypes Expanded -->
   <Operation Class="PatchOperationAdd">
     <xpath>Defs</xpath>
     <value>
