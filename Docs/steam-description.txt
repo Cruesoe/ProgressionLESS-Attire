@@ -40,3 +40,6 @@ Keeps all of the original's mod support, including:
 [b]Replaces the original. Don't use both.[/b]
 
 [b]Switching mid-game isn't recommended.[/b] Many of the original's research projects are merged or removed, so swapping Progression: Attire for this fork in an existing save can lose research progress. Start a new game when you switch.
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
