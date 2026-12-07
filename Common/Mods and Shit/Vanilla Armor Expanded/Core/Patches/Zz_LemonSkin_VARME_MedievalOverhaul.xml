@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Runs after every other patch here, so nothing targets these items once they are removed -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Footwear_BootsPlate"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>Defs/*/apparelRequired/li[.="VAE_Footwear_PlateBoots"]</xpath>
+          <value>
+            <li>DankPyon_Footwear_BootsPlate</li>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="VAE_Footwear_PlateBoots"]</xpath>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Handwear_GlovesPlate"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>Defs/*/apparelRequired/li[.="VAE_Handwear_PlateGloves"]</xpath>
+          <value>
+            <li>DankPyon_Handwear_GlovesPlate</li>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="VAE_Handwear_PlateGloves"]</xpath>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Dankpyon_Apparel_Gambeson"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>Defs/*/apparelRequired/li[.="VAE_Apparel_Gambeson"]</xpath>
+          <value>
+            <li>Dankpyon_Apparel_Gambeson</li>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="VAE_Apparel_Gambeson"]</xpath>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Apparel_Leather_Tunic"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>Defs/*/apparelRequired/li[.="VAE_Apparel_QuiltedVest"]</xpath>
+          <value>
+            <li>DankPyon_Apparel_Leather_Tunic</li>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="VAE_Apparel_QuiltedVest"]</xpath>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Apparel_Breast_Plate"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>Defs/*/apparelRequired/li[.="VAE_Apparel_Chestplate"]</xpath>
+          <value>
+            <li>DankPyon_Apparel_Breast_Plate</li>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="VAE_Apparel_Chestplate"]</xpath>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>
