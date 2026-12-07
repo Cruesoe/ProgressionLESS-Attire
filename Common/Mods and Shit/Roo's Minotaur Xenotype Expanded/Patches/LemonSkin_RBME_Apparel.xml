@@ -226,7 +226,6 @@
       <researchPrerequisite>LemonSkin_TribalHeaddress</researchPrerequisite>
     </value>
   </Operation>
-  <!-- Cowbell also keeps its Smithing requirement -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="RBME_Cowbell"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationAdd">

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Make_Leaf_Skirt -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/RecipeDef[defName="Make_Leaf_Skirt"]/researchPrerequisite</xpath>
     <match Class="PatchOperationReplace">

@@ -22,28 +22,6 @@
     </value>
   </Operation>
 
-  <!-- MO Compatibility -->
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="DankPyon_Footwear_BootsPlate"]</xpath>
-    <match Class="PatchOperationConditional">
-      <xpath>/Defs/*[*]/apparelRequired/li[.="VAE_Footwear_PlateBoots"]</xpath>
-      <match Class="PatchOperationReplace">
-        <xpath>/Defs/*[*]/apparelRequired/li[.="VAE_Footwear_PlateBoots"]</xpath>
-        <value>
-          <li>DankPyon_Footwear_BootsPlate</li>
-        </value>
-      </match>
-    </match>
-  </Operation>
-
-
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="DankPyon_Footwear_BootsPlate"]</xpath>
-    <match Class="PatchOperationRemove">
-      <xpath>Defs/ThingDef[defName="VAE_Footwear_PlateBoots"]</xpath>
-    </match>
-  </Operation>
-
   <!-- VAE_Footwear_MarineBoots -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[defName="VAE_Footwear_MarineBoots"]/thingCategories</xpath>

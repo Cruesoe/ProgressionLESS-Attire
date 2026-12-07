@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- RBSFE_Faecrown -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="RBSFE_Faecrown"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationReplace">
@@ -16,7 +15,6 @@
       </value>
     </nomatch>
   </Operation>
-  <!-- RBSFE_Faerose -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="RBSFE_Faerose"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationReplace">
@@ -32,7 +30,6 @@
       </value>
     </nomatch>
   </Operation>
-  <!-- RBSFE_Faescarf -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="RBSFE_Faescarf"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationReplace">
