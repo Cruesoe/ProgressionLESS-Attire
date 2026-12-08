@@ -41,6 +41,15 @@
       </thingCategories>
     </value>
   </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Apparel_KidHelmet"]/recipeMaker/researchPrerequisite</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>ComplexClothing</li>
+        <li>Smithing</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
   <!-- Patch research technology -->
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="Apparel_KidRomper"]/recipeMaker</xpath>
