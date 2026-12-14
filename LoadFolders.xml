@@ -71,6 +71,7 @@
     <li IfModActive="det.spacerarsenal">Common/Mods and Shit/Spacer Arsenal</li>
 
     <li IfModActive="KidApparelExpanded.Goblins4Lyfe">Common/Mods and Shit/Kid Apparel Expanded</li>
+    <li IfModActiveAll="KidApparelExpanded.Goblins4Lyfe,OskarPotocki.VFE.Tribals">Common/Mods and Shit/Kid Apparel Expanded/VFETribals</li>
     <li IfModActive="sarg.alphagenes">Common/Mods and Shit/Alpha Genes</li>
     <li IfModActive="hlx.UltratechAlteredCarbon">Common/Mods and Shit/Altered Carbon</li>
     <li IfModActive="detvisor.impactweaponryreloaded">Common/Mods and Shit/Impact Weaponry - Reloaded</li>
@@ -201,6 +202,7 @@
     <li IfModActive="det.spacerarsenal">Common/Mods and Shit/Spacer Arsenal</li>
 
     <li IfModActive="KidApparelExpanded.Goblins4Lyfe">Common/Mods and Shit/Kid Apparel Expanded</li>
+    <li IfModActiveAll="KidApparelExpanded.Goblins4Lyfe,OskarPotocki.VFE.Tribals">Common/Mods and Shit/Kid Apparel Expanded/VFETribals</li>
     <li IfModActive="sarg.alphagenes">Common/Mods and Shit/Alpha Genes</li>
     <li IfModActive="hlx.UltratechAlteredCarbon">Common/Mods and Shit/Altered Carbon</li>
     <li IfModActive="detvisor.impactweaponryreloaded">Common/Mods and Shit/Impact Weaponry - Reloaded</li>
