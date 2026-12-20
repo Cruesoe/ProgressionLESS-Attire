@@ -249,11 +249,16 @@
       </thingCategories>
     </value>
   </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>Defs/ThingDef[defName="VFEM2_Apparel_PaddedHelmet"]/recipeMaker/researchPrerequisite</xpath>
-    <value>
-      <researchPrerequisite>LemonSkin_RusticClothing</researchPrerequisite>
-    </value>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="DankPyon_ProtectiveClothing"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="VFEM2_Apparel_PaddedHelmet"]/recipeMaker/researchPrerequisite</xpath>
+      <value><researchPrerequisite>DankPyon_ProtectiveClothing</researchPrerequisite></value>
+    </match>
+    <nomatch Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="VFEM2_Apparel_PaddedHelmet"]/recipeMaker/researchPrerequisite</xpath>
+      <value><researchPrerequisite>LemonSkin_RusticClothing</researchPrerequisite></value>
+    </nomatch>
   </Operation>
   <!-- Chaperon -->
   <Operation Class="PatchOperationRemove">
