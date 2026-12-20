@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="USH_RespiratorMask"]/recipeMaker/researchPrerequisite[text()="Machining"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="USH_RespiratorMask"]/recipeMaker/researchPrerequisite[text()="Machining"]</xpath>
+      <value><researchPrerequisite>LemonSkin_GasMask</researchPrerequisite></value>
+    </match>
+  </Operation>
+</Patch>

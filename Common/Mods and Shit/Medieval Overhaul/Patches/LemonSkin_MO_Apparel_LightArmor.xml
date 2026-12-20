@@ -80,7 +80,7 @@
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[defName="DankPyon_Apparel_Padded_Surcoat"]/recipeMaker/researchPrerequisite</xpath>
     <value>
-      <researchPrerequisite>LemonSkin_RusticClothing</researchPrerequisite>
+      <researchPrerequisite>DankPyon_ProtectiveClothing</researchPrerequisite>
     </value>
   </Operation>
   <!-- Dankpyon_Apparel_Gambeson -->
@@ -110,7 +110,7 @@
     <xpath>Defs/ThingDef[defName="Dankpyon_Apparel_Gambeson"]/recipeMaker/researchPrerequisite</xpath>
     <value>
       <researchPrerequisites>
-        <li>LemonSkin_RusticClothing</li>
+        <li>DankPyon_ProtectiveClothing</li>
         <li>DankPyon_LeatherTanning</li>
       </researchPrerequisites>
     </value>

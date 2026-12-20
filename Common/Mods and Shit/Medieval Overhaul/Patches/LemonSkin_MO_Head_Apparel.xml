@@ -84,14 +84,14 @@
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[defName="DankPyon_Headgear_ArmingCap"]/recipeMaker/researchPrerequisite</xpath>
     <value>
-      <researchPrerequisite>LemonSkin_RusticClothing</researchPrerequisite>
+      <researchPrerequisite>DankPyon_ProtectiveClothing</researchPrerequisite>
     </value>
   </Operation>
   <!-- DankPyon_Headgear_FullArmingCap -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[defName="DankPyon_Headgear_FullArmingCap"]/recipeMaker/researchPrerequisite</xpath>
     <value>
-      <researchPrerequisite>LemonSkin_RusticClothing</researchPrerequisite>
+      <researchPrerequisite>DankPyon_ProtectiveClothing</researchPrerequisite>
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">

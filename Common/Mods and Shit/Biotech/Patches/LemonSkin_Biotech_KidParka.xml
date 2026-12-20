@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_KidParka"]/recipeMaker/researchPrerequisite[@IsNull="True"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Apparel_KidParka"]/recipeMaker/researchPrerequisite[@IsNull="True"]</xpath>
+      <value><researchPrerequisite Inherit="False">ComplexClothing</researchPrerequisite></value>
+    </match>
+  </Operation>
+</Patch>

@@ -98,6 +98,7 @@
     <li IfModActive="as1aw.morehunterdrones">Common/Mods and Shit/More Hunter Drones</li>
     <li IfModActive="Ushanka.BiologicalWarfare">Common/Mods and Shit/Ushanka's Biological Warfare</li>
     <li IfModActive="Ushanka.BiologicalWarfare" IfModNotActive="CETeam.CombatExtended">Common/Mods and Shit/Ushanka's Biological Warfare/WithoutCombatExtended</li>
+    <li IfModActiveAll="Ushanka.BiologicalWarfare,ludeon.rimworld.biotech">Common/Mods and Shit/Ushanka's Biological Warfare/Biotech</li>
     <li IfModActive="CatLover366.BootsAndGloves">Common/Mods and Shit/Cat's Boots and Gloves</li>
     <li IfModActive="River.Tribal.Shoes">Common/Mods and Shit/River's Tribal Shoes</li>
 
@@ -229,6 +230,7 @@
     <li IfModActive="as1aw.morehunterdrones">Common/Mods and Shit/More Hunter Drones</li>
     <li IfModActive="Ushanka.BiologicalWarfare">Common/Mods and Shit/Ushanka's Biological Warfare</li>
     <li IfModActive="Ushanka.BiologicalWarfare" IfModNotActive="CETeam.CombatExtended">Common/Mods and Shit/Ushanka's Biological Warfare/WithoutCombatExtended</li>
+    <li IfModActiveAll="Ushanka.BiologicalWarfare,ludeon.rimworld.biotech">Common/Mods and Shit/Ushanka's Biological Warfare/Biotech</li>
     <li IfModActive="CatLover366.BootsAndGloves">Common/Mods and Shit/Cat's Boots and Gloves</li>
     <li IfModActive="River.Tribal.Shoes">Common/Mods and Shit/River's Tribal Shoes</li>
 
