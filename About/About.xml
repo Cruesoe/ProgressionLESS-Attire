@@ -104,5 +104,6 @@ For a really good modpack, check out The Progression Modpack on the Steam Worksh
   </loadAfter>
   <loadBefore>
     <li>Rosalina.Mating.Press</li>
+    <li>Rosaline.GenericAmmoExperience</li>
   </loadBefore>
 </ModMetaData>
